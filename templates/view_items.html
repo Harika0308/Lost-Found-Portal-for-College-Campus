@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>View Items</title>
+</head>
+
+<body>
+
+<h2>Lost Items</h2>
+<ul>
+{% for i in lost %}
+<li>{{i[1]}} lost {{i[2]}}</li>
+{% endfor %}
+</ul>
+
+<h2>Found Items</h2>
+<ul>
+{% for i in found %}
+<li>{{i[1]}} found {{i[2]}}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
